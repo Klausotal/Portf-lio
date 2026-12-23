@@ -1,6 +1,6 @@
 # Portfolio — Klaus Bordin Griebel Rampoldi
 
-Portfolio professionale in italiano: reti Cisco, cybersecurity, Linux, Python,
+Portfolio professionale in sei lingue (italiano, inglese, portoghese, spagnolo, tedesco, francese): reti Cisco, cybersecurity, Linux, Python,
 qualità, dati e supporto IT. Pavia, Italia.
 
 **Sito:** https://klausotal.github.io/Portf-lio/
