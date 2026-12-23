@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+<rect width="1200" height="627" fill="#0b1220"/>
+<rect y="613" width="1200" height="14" fill="#38bdf8"/>
+<g stroke="#24344f" stroke-width="3"><path d="M980 110 L1080 190 L920 240 L1040 320 L950 420 L1100 470 M980 110 L920 240" fill="none"/></g>
+<g fill="#38bdf8"><circle cx="980" cy="110" r="10"/><circle cx="1080" cy="190" r="7"/><circle cx="920" cy="240" r="6"/><circle cx="1040" cy="320" r="9"/><circle cx="950" cy="420" r="6"/><circle cx="1100" cy="470" r="8"/></g>
+<text x="72" y="120" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#34d399">KLAUS BORDIN GRIEBEL RAMPOLDI</text>
+<text x="70" y="225" font-family="Arial, sans-serif" font-size="76" font-weight="bold" fill="#e8eef7">Reti e Cybersecurity</text>
+<text x="72" y="290" font-family="Arial, sans-serif" font-size="40" fill="#a7b4c8">Qualità · Supporto IT · Linux · Python</text>
+<text x="72" y="465" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#38bdf8">Portfolio professionale — Pavia, Italia</text>
+<text x="72" y="520" font-family="Arial, sans-serif" font-size="30" fill="#a7b4c8">Cisco CCNA in preparazione · Generation Italy</text>
+</svg>
