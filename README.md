@@ -1,6 +1,6 @@
-# Portfolio — Klaus Bordin Griebel Rampoldi
+# Klausotal Labs — Radici e Reti
 
-Portfolio professionale in sei lingue (italiano, inglese, portoghese, spagnolo, tedesco, francese): reti Cisco, cybersecurity, Linux, Python,
+Laboratori e progetti di Klaus Bordin Griebel Rampoldi in sei lingue (italiano, inglese, portoghese, spagnolo, tedesco, francese): reti Cisco, cybersecurity, Linux, Python,
 qualità, dati e supporto IT. Pavia, Italia.
 
 **Sito:** https://klausotal.github.io/Portf-lio/
