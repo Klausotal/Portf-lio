@@ -10,6 +10,8 @@ laboratorio end-to-end casa/provider/data center, hardening SSH su router
 e switch, attacco rogue DHCP e difesa con DHCP snooping, studio
 Linux/Python e analisi dati/KPI. Mini-video passo a passo in preparazione
 (copioni pronti); gli slot video sono già predisposti nelle schede.
+Video di presentazione di Klaus già incorporati (hero, reti, dati, siti,
+gestione, logistica) in `assets/videos/`.
 
 **Sito:** https://klausotal.github.io/Portf-lio/
 
